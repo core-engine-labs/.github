@@ -96,7 +96,6 @@ Please review the contribution guidelines of the individual repository before su
 | Repositories | [Explore Projects](https://github.com/orgs/core-engine-labs/repositories) |
 | Discussions | [Join Discussions](https://github.com/orgs/core-engine-labs/discussions) |
 | Issues | [Report an Issue](https://github.com/core-engine-labs/hooklex/issues) |
-| Twitter / X | [@Coreenginewdux](https://x.com/Coreenginewdux) |
 
 ---
 
@@ -117,5 +116,4 @@ We build with purpose. We engineer for reliability. We believe in open source.
   <a href="https://github.com/core-engine-labs">GitHub</a> •
   <a href="https://github.com/orgs/core-engine-labs/repositories">Projects</a> •
   <a href="https://github.com/orgs/core-engine-labs/discussions">Community</a> •
-  <a href="https://x.com/Coreenginewdux">Twitter / X</a>
 </p>
